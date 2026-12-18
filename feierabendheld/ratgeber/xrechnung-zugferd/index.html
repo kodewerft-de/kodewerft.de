@@ -7,16 +7,16 @@
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="top"><div class="wrap"><a class="brand" href="../../../" aria-label="Kodewerft – Startseite"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b6cf0"/><stop offset="1" stop-color="#22306e"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M12.5 8.5 8.5 12.5l4 4M19.5 8.5l4 4-4 4" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 22.5c3.2 2.6 6.3 2.6 9.5 0s6.3-2.6 9.5 0" fill="none" stroke="#8fe3d6" stroke-width="2.3" stroke-linecap="round"/></svg>Kodewerft</a>
-<nav aria-label="Hauptnavigation"><ul class="nav"><li><a href="../../../index.html#apps">Apps</a></li><li><a href="../../../versprechen.html">Versprechen</a></li><li><a href="../../../index.html#studio">Studio</a></li><li><a href="../../../presse.html">Kontakt</a></li></ul></nav></div></header>
+<nav aria-label="Hauptnavigation"><ul class="nav"><li><a href="../../../#apps">Apps</a></li><li><a href="../../../versprechen.html">Versprechen</a></li><li><a href="../../../#studio">Studio</a></li><li><a href="../../../presse.html">Kontakt</a></li></ul></nav></div></header>
 <main id="inhalt">
-<div class="wrap page-head prose"><p class="label"><a href="../">Ratgeber</a> · Feierabendheld</p><h1>XRechnung oder ZUGFeRD: der Unterschied einfach erklärt</h1>
+<div class="wrap page-head prose"><p class="label"><a href="../">Ratgeber</a> · Feierabendheld</p><h1><span class="name">XRechnung</span> oder <span class="name">ZUGFeRD</span>: der Unterschied einfach erklärt</h1>
 <p class="lead">Beide Formate erfüllen die E‑Rechnungspflicht, wenn sie richtig erstellt sind. Sie unterscheiden sich darin, wie die Rechnung aussieht und wer sie lesen kann.</p><p class="muted">Stand: 18. Dezember 2026</p></div>
 <div class="wrap prose">
-<h2>XRechnung</h2>
+<h2><span class="name">XRechnung</span></h2>
 <p>XRechnung ist der deutsche Standard für elektronische Rechnungen an öffentliche Auftraggeber und setzt die europäische Norm EN 16931 um. Herausgegeben wird er von der Koordinierungsstelle für IT-Standards (KoSIT). Eine XRechnung ist eine reine XML-Datei in einer von zwei Syntaxen, UBL oder UN/CEFACT CII. Ohne passendes Programm sieht man nur Daten, kein Rechnungsbild.</p>
 <p>Aktuell gilt die Version 3.0 (Stand der Spezifikation 3.0.2); sie bleibt mindestens bis 31. Juli 2027 in Kraft. Eine Vorversion von XRechnung 4.0 ist seit September 2026 veröffentlicht, aber noch nicht gültig.</p>
 
-<h2>ZUGFeRD</h2>
+<h2><span class="name">ZUGFeRD</span></h2>
 <p>ZUGFeRD ist ein hybrides Format: ein PDF, in das die Rechnungsdaten als XML-Datei eingebettet sind. Menschen lesen das PDF, Buchhaltungsprogramme die Daten. Herausgegeben wird ZUGFeRD vom Forum elektronische Rechnung Deutschland (FeRD), gemeinsam mit dem französischen Gegenstück Factur-X. Weichen PDF und XML voneinander ab, sind die strukturierten Daten maßgeblich.</p>
 <p>ZUGFeRD gibt es in Profilen mit unterschiedlich vielen Angaben: MINIMUM, BASIC WL, BASIC, EN 16931 (früher COMFORT), EXTENDED und XRECHNUNG. Als E‑Rechnung im Sinne des Umsatzsteuergesetzes gelten die Profile ab BASIC; MINIMUM und BASIC WL sind nur Buchungshilfen. Die neue Version ZUGFeRD 2.6 tritt am 4. Januar 2027 in Kraft und ist rückwärtskompatibel.</p>
 
@@ -31,11 +31,11 @@
 <h2>Was der KoSIT-Validator prüft</h2>
 <p>Die KoSIT stellt einen kostenlosen Validator bereit. Er prüft eine XML-Rechnung gegen das XML-Schema und gegen Schematron-Regeln der jeweiligen Konfiguration, etwa für XRechnung, und gibt einen Prüfbericht mit einer Empfehlung zur Annahme aus. Er prüft also, ob die Datei formal dem Standard entspricht, nicht, ob Preise oder Leistungen stimmen. Für ZUGFeRD im Profil EXTENDED gibt es eigene Prüfdateien von FeRD; die XRechnung-Regeln sind dafür nicht gedacht.</p>
 <h2>Häufige Fragen</h2>
-<h3>Ist ein PDF per E-Mail eine E‑Rechnung?</h3>
+<h3>Ist ein PDF per E‑Mail eine E‑Rechnung?</h3>
 <p>Nein. Eine E‑Rechnung muss in einem strukturierten elektronischen Format vorliegen (§ 14 Abs. 1 UStG). Ein einfaches PDF ist eine sonstige Rechnung; ein ZUGFeRD-PDF mit eingebetteten Daten ab dem Profil BASIC zählt dagegen als E‑Rechnung.</p>
-<h3>Welche ZUGFeRD-Profile gelten als E‑Rechnung?</h3>
+<h3>Welche <span class="name">ZUGFeRD</span>-Profile gelten als E‑Rechnung?</h3>
 <p>BASIC, EN 16931, EXTENDED und XRECHNUNG. MINIMUM und BASIC WL gelten nur als Buchungshilfe.</p>
-<h3>Was gilt, wenn PDF und XML bei ZUGFeRD voneinander abweichen?</h3>
+<h3>Was gilt, wenn PDF und XML bei <span class="name">ZUGFeRD</span> voneinander abweichen?</h3>
 <p>Maßgeblich ist der strukturierte Teil, also die XML-Daten.</p>
 
 <div class="note"><p><strong>Hinweis:</strong> Dieser Artikel gibt einen allgemeinen Überblick, Stand 18. Dezember 2026. Er ist keine Steuer- oder Rechtsberatung. Für deinen Einzelfall frag bitte deine Steuerberaterin, deinen Steuerberater oder deine Handwerkskammer.</p></div>

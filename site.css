@@ -118,7 +118,7 @@ details p{padding-bottom:16px;margin:0;color:var(--muted)}
 background-image:linear-gradient(var(--hg) 1px,transparent 1px),linear-gradient(90deg,var(--hg) 1px,transparent 1px);background-size:28px 28px}
 .apphero .wrap{display:grid;gap:clamp(16px,4vw,48px);grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:center;padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(36px,6vw,72px)}
 .apphero .label{color:inherit;opacity:.75}
-.apphero h1{color:inherit;margin:.1em 0 .3em}
+.apphero h1{color:inherit;margin:.1em 0 .3em;font-size:clamp(2.3rem,6vw,4.3rem)}
 .apphero .say{font:400 clamp(1.2rem,2.4vw,1.55rem)/1.4 var(--display);max-width:24em;margin:0 0 22px}
 .apphero .stamp{color:inherit}
 .apphero .icon{width:64px;height:64px;border-radius:24%;margin-bottom:18px}
@@ -187,6 +187,8 @@ body.app{--brand:var(--a)}
 
 /* long German words in page titles may hyphenate; product names never do */
 .page-head h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+@media (max-width:360px){.page-head h1{font-size:2.15rem}}
+.name{hyphens:manual;-webkit-hyphens:manual}
 .apphero h1,.slip h3 a{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal}  /* break only between words of a name, never inside one */
 /* Feierabendheld: evening sun over the site, warm workshop tones */
 .hero-feierabendheld{--hb:#fff1e2;--hi:#4a1a06;--hg:rgba(196,72,11,.08)}

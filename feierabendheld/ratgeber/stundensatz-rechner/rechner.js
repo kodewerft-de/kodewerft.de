@@ -11,7 +11,13 @@
     var tage = tageWoche * 52 - feiertage - urlaub - krank;
     var std = tage * stdTag * produktiv / 100;
     var kosten = lohn + gemein;
-    var ok = [tage, std, kosten, zuschlag].every(isFinite) && tage > 0 && std > 0 && kosten >= 0 && zuschlag >= 0;
+    var unplausibel = [];
+    if (tageWoche > 7) unplausibel.push("höchstens 7 Arbeitstage pro Woche");
+    if (stdTag > 24) unplausibel.push("höchstens 24 Stunden pro Tag");
+    if (produktiv > 100) unplausibel.push("höchstens 100 % verrechenbare Stunden");
+    if ([tageWoche, stdTag, feiertage, urlaub, krank, produktiv, lohn, gemein, zuschlag].some(function (x) { return x < 0; })) unplausibel.push("keine negativen Werte");
+    var ok = !unplausibel.length && [tage, std, kosten, zuschlag].every(isFinite) && tage > 0 && std > 0 && kosten >= 0 && zuschlag >= 0;
+    if (unplausibel.length) { ["o-tage", "o-std", "o-kosten", "o-netto", "o-brutto"].forEach(function (i) { out(i, "–"); }); out("o-hint", "Bitte prüf deine Angaben: " + unplausibel.join(", ") + "."); return; }
     out("o-tage", isFinite(tage) && tage > 0 ? num.format(tage) : "–");
     out("o-std", isFinite(std) && std > 0 ? num.format(std) : "–");
     var offen = ["tageWoche", "stdTag", "feiertage", "urlaub", "krank", "produktiv", "lohn", "gemein", "zuschlag"].filter(function (id) { return !isFinite(v(id)); })

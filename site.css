@@ -187,10 +187,6 @@ body.app{--brand:var(--a)}
 @media (max-width:560px){.top .wrap{padding-top:8px;padding-bottom:6px}.nav{margin-left:-11px}.nav a{padding:6px 9px}.facts div{grid-template-columns:1fr;gap:2px}}
 @media print{.top,.foot-site,.cta,.motif{display:none}body{background:#fff;color:#000}}
 
-.app-lantern-leap{--a:#c2185b;--a2:#8e0f45;--a1:#ff9a5c}
-.app-mosaic-mile{--a:#11698e;--a2:#0b4f6c;--a1:#5fd8cc}
-.app-ember-hour{--a:#3a1c9e;--a2:#2a1275;--a1:#9a85ff}
-.app-seafoam-pause{--a:#1f7a70;--a2:#17625a;--a1:#7fd8be}
 .app-common-purse{--a:#a5530a;--a2:#7a3d06;--a1:#f6c344}
 .app-slate-sprint{--a:#0f766e;--a2:#115e59;--a1:#5eead4}
 .app-pendulum-bloom{--a:#c2410c;--a2:#9a3412;--a1:#fdba74}

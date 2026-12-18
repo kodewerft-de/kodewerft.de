@@ -18,13 +18,13 @@
     if (lohn > 10000000 || gemein > 10000000) unplausibel.push("Lohn und Gemeinkosten höchstens 10 Millionen Euro im Jahr");
     if (zuschlag > 200) unplausibel.push("Zuschlag höchstens 200 %");
     if ([tageWoche, stdTag, feiertage, urlaub, krank, produktiv, lohn, gemein, zuschlag].some(function (x) { return x < 0; })) unplausibel.push("keine negativen Werte");
-    var ok = !unplausibel.length && [tage, std, kosten, zuschlag].every(isFinite) && tage > 0 && std > 0 && kosten >= 0 && zuschlag >= 0;
+    var ok = !unplausibel.length && [tage, std, kosten, zuschlag].every(isFinite) && tage > 0 && std >= 100 && kosten >= 0 && zuschlag >= 0;
     if (unplausibel.length) { ["o-tage", "o-std", "o-kosten", "o-netto", "o-brutto"].forEach(function (i) { out(i, "–"); }); out("o-hint", "Bitte prüf deine Angaben: " + unplausibel.join(", ") + "."); return; }
     out("o-tage", isFinite(tage) && tage > 0 ? num.format(tage) : "–");
     out("o-std", isFinite(std) && std > 0 ? num.format(std) : "–");
     var offen = ["tageWoche", "stdTag", "feiertage", "urlaub", "krank", "produktiv", "lohn", "gemein", "zuschlag"].filter(function (id) { return !isFinite(v(id)); })
       .map(function (id) { var l = f.querySelector('label[for="' + id + '"]'); return l ? l.firstChild.textContent.trim() : id; });
-    out("o-hint", offen.length ? "Noch offen: " + offen.join(", ") + "." : (ok ? "" : "Bitte prüf deine Angaben: Es bleiben keine verrechenbaren Stunden übrig."));
+    out("o-hint", offen.length ? "Noch offen: " + offen.join(", ") + "." : (ok ? "" : "Bitte prüf deine Angaben: Es bleiben weniger als 100 verrechenbare Stunden im Jahr übrig."));
     if (!ok) { ["o-kosten", "o-netto", "o-brutto"].forEach(function (i) { out(i, "–"); }); return; }
     var proStd = kosten / std, netto = proStd * (1 + zuschlag / 100);
     out("o-kosten", eur.format(proStd));

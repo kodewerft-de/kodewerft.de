@@ -237,7 +237,7 @@ body.app{--brand:var(--a)}
 .foot-site a{color:var(--muted)}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-@media (max-width:560px){.top .wrap{padding-top:8px;padding-bottom:6px}.nav{margin-left:-11px}.nav a{padding:6px 9px}.facts div{grid-template-columns:1fr;gap:2px}}
+@media (max-width:560px){.top .wrap{padding-top:8px;padding-bottom:6px}.nav{margin-left:-11px;padding-right:6px}.nav a{padding:6px 9px}.facts div{grid-template-columns:1fr;gap:2px}}
 @media print{.top,.foot-site,.cta,.motif{display:none}body{background:#fff;color:#000}}
 
 .app-every-fifth{--a:#0e6464;--a2:#2e9e92;--a1:#5cc8bc}

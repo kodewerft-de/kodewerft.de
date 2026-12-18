@@ -15,12 +15,12 @@
 <div class="wrap prose">
 <form id="rechner" class="calc" action="#" autocomplete="off">
 <fieldset><legend>1 · Deine Zeit im Jahr</legend>
-<div class="row"><label for="tageWoche">Arbeitstage pro Woche</label><input type="number" id="tageWoche" name="tageWoche" min="0" step="any" inputmode="decimal" value="5" aria-describedby="tageWoche-u"><span id="tageWoche-u" class="unit">Tage</span></div>
-<div class="row"><label for="stdTag">Arbeitsstunden pro Tag</label><input type="number" id="stdTag" name="stdTag" min="0" step="any" inputmode="decimal" value="8" aria-describedby="stdTag-u"><span id="stdTag-u" class="unit">Stunden</span></div>
+<div class="row"><label for="tageWoche">Arbeitstage pro Woche</label><input type="number" id="tageWoche" name="tageWoche" min="0" step="any" inputmode="decimal" value="5" max="7" aria-describedby="tageWoche-u"><span id="tageWoche-u" class="unit">Tage</span></div>
+<div class="row"><label for="stdTag">Arbeitsstunden pro Tag</label><input type="number" id="stdTag" name="stdTag" min="0" step="any" inputmode="decimal" value="8" max="24" aria-describedby="stdTag-u"><span id="stdTag-u" class="unit">Stunden</span></div>
 <div class="row"><label for="feiertage">Feiertage an Arbeitstagen<small>je nach Bundesland unterschiedlich</small></label><input type="number" id="feiertage" name="feiertage" min="0" step="any" inputmode="decimal" placeholder="z. B. 10" aria-describedby="feiertage-u"><span id="feiertage-u" class="unit">Tage</span></div>
 <div class="row"><label for="urlaub">Urlaubstage</label><input type="number" id="urlaub" name="urlaub" min="0" step="any" inputmode="decimal" placeholder="z. B. 30" aria-describedby="urlaub-u"><span id="urlaub-u" class="unit">Tage</span></div>
 <div class="row"><label for="krank">Krankheitstage (geschätzt)</label><input type="number" id="krank" name="krank" min="0" step="any" inputmode="decimal" placeholder="z. B. 8" aria-describedby="krank-u"><span id="krank-u" class="unit">Tage</span></div>
-<div class="row"><label for="produktiv">Anteil verrechenbarer Stunden<small>Zeit beim Kunden, ohne Büro, Fahrten, Angebote und Einkauf</small></label><input type="number" id="produktiv" name="produktiv" min="0" step="any" inputmode="decimal" placeholder="z. B. 70" aria-describedby="produktiv-u"><span id="produktiv-u" class="unit">Prozent</span></div>
+<div class="row"><label for="produktiv">Anteil verrechenbarer Stunden<small>Zeit beim Kunden, ohne Büro, Fahrten, Angebote und Einkauf</small></label><input type="number" id="produktiv" name="produktiv" min="0" step="any" inputmode="decimal" max="100" placeholder="z. B. 70" aria-describedby="produktiv-u"><span id="produktiv-u" class="unit">Prozent</span></div>
 </fieldset>
 <fieldset><legend>2 · Deine Kosten im Jahr</legend>
 <div class="row"><label for="lohn">Lohn pro Jahr<small>Unternehmerlohn oder Bruttolohn inklusive Arbeitgeberanteilen, pro Jahr</small></label><input type="number" id="lohn" name="lohn" min="0" step="any" inputmode="decimal" aria-describedby="lohn-u"><span id="lohn-u" class="unit">Euro</span></div>

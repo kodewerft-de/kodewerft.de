@@ -183,6 +183,45 @@ body.app{--brand:var(--a)}
 @keyframes rise{from{transform:scaleY(0)}}
 @keyframes draw{from{stroke-dashoffset:440}to{stroke-dashoffset:0}}
 
+h1{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+/* Feierabendheld: evening sun over the site, warm workshop tones */
+.hero-feierabendheld{--hb:#fff1e2;--hi:#4a1a06;--hg:rgba(196,72,11,.08)}
+.fh-glow{fill:#ffb13b;opacity:.18}.fh-ground{fill:#f7dcc0}.fh-line{stroke:#c4480b;stroke-width:2}
+@media (prefers-color-scheme:dark){.hero-feierabendheld{--hb:#1d1210;--hi:#ffe3cc;--hg:rgba(255,154,77,.07)}.fh-ground{fill:#2b1a14}.fh-line{stroke:#ff9a4d}.fh-glow{opacity:.12}}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,240px);gap:clamp(20px,5vw,56px);align-items:center;margin:clamp(36px,6vw,64px) 0;padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.feature:nth-of-type(even){grid-template-columns:minmax(170px,240px) minmax(0,1fr)}.feature:nth-of-type(even) .feature-shot{order:-1}
+.feature h2{margin-top:.1em}.feature p:last-child{margin-bottom:0}
+.feature-shot{margin:0}.feature-shot img{width:100%;height:auto;display:block;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.fh-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:clamp(36px,6vw,56px) 0}
+.fh-cards .card{display:block;text-decoration:none;color:inherit}.fh-cards .card:hover{border-color:var(--brand)}
+.fh-cards h3{margin:.2em 0 .4em;color:var(--brand)}.fh-cards p:last-child{color:var(--muted)}
+@media (max-width:640px){.feature,.feature:nth-of-type(even){grid-template-columns:1fr}.feature:nth-of-type(even) .feature-shot{order:0}.feature-shot{max-width:240px}}
+
+/* guide (Ratgeber) and calculator */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.guide-list{list-style:none;padding:0;margin:1.2em 0;display:grid;gap:14px}
+.guide-list a{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.guide-list a:hover{border-color:var(--brand)}
+.guide-list strong{display:block;font:600 1.15rem/1.3 var(--display);color:var(--brand);margin-bottom:4px}
+.guide-list span{color:var(--muted)}
+.sources{font-size:.92rem;color:var(--muted)}
+.sources li{margin:.3em 0}
+.calc{display:grid;gap:18px;margin:1.4em 0}
+.calc fieldset{border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px 8px;background:var(--surface);margin:0}
+.calc legend{font:600 .78rem/1 var(--label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 6px}
+.calc .row{display:grid;grid-template-columns:1fr minmax(7.5em,10em);gap:6px 14px;align-items:center;margin:0 0 12px}
+.calc label{font-weight:600}
+.calc small{display:block;font-weight:400;color:var(--muted)}
+.calc input[type=number]{font:inherit;font-variant-numeric:tabular-nums;width:100%;padding:9px 10px;border-radius:9px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);text-align:right}
+.calc input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.calc .check{display:flex;gap:10px;align-items:center;font-weight:600;margin:0 0 12px}
+.result{border-radius:var(--radius);background:var(--ink);color:var(--paper);padding:22px}
+.result dl{display:grid;grid-template-columns:1fr auto;gap:8px 18px;margin:0}
+.result dt{opacity:.8}.result dd{margin:0;font-variant-numeric:tabular-nums;text-align:right}
+.result .big{display:contents}
+.result .big dt,.result .big dd{font:600 1.35rem/1.3 var(--display);opacity:1}
+@media (max-width:560px){.calc .row{grid-template-columns:1fr}}
+
 /* footer */
 .foot-site{padding:0 0 48px;font-size:.92rem;color:var(--muted)}
 .foot-site .wrap{display:flex;gap:16px 28px;justify-content:space-between;flex-wrap:wrap;align-items:center;padding-top:28px}
@@ -200,3 +239,4 @@ body.app{--brand:var(--a)}
 .app-buckle-dawn{--a:#b2402d;--a2:#8f2f20;--a1:#ff7a63}
 .app-common-purse{--a:#a5530a;--a2:#7a3d06;--a1:#f6c344}
 .app-paint-fan{--a:#86198f;--a2:#701a75;--a1:#e879f9}
+.app-feierabendheld{--a:#b9450f;--a2:#f0641e;--a1:#ff9a4d}

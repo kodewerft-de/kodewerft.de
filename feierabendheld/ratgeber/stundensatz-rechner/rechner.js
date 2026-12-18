@@ -14,6 +14,9 @@
     var ok = [tage, std, kosten, zuschlag].every(isFinite) && tage > 0 && std > 0 && kosten >= 0 && zuschlag >= 0;
     out("o-tage", isFinite(tage) && tage > 0 ? num.format(tage) : "–");
     out("o-std", isFinite(std) && std > 0 ? num.format(std) : "–");
+    var offen = ["tageWoche", "stdTag", "feiertage", "urlaub", "krank", "produktiv", "lohn", "gemein", "zuschlag"].filter(function (id) { return !isFinite(v(id)); })
+      .map(function (id) { var l = f.querySelector('label[for="' + id + '"]'); return l ? l.firstChild.textContent.trim() : id; });
+    out("o-hint", offen.length ? "Noch offen: " + offen.join(", ") + "." : (ok ? "" : "Bitte prüf deine Angaben: Es bleiben keine verrechenbaren Stunden übrig."));
     if (!ok) { ["o-kosten", "o-netto", "o-brutto"].forEach(function (i) { out(i, "–"); }); return; }
     var proStd = kosten / std, netto = proStd * (1 + zuschlag / 100);
     out("o-kosten", eur.format(proStd));

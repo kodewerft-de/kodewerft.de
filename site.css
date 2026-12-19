@@ -191,7 +191,7 @@ body.app{--brand:var(--a)}
 @media (min-width:720px){.page-head h1,.prose h2{hyphens:manual;-webkit-hyphens:manual}}  /* wide screens: whole words only */
 .name{hyphens:manual;-webkit-hyphens:manual}
 .apphero h1,.slip h3 a{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal}  /* break only between words of a name, never inside one */
-/* Feierabendheld: evening sun over the site, warm workshop tones */
+/* Day's Done: evening sun over the site, warm workshop tones */
 .hero-feierabendheld{--hb:#fff1e2;--hi:#4a1a06;--hg:rgba(196,72,11,.08)}
 .fh-glow{fill:#ffb13b;opacity:.18}.fh-ground{fill:#f7dcc0}.fh-line{stroke:#c4480b;stroke-width:2}
 @media (prefers-color-scheme:dark){.hero-feierabendheld{--hb:#1d1210;--hi:#ffe3cc;--hg:rgba(255,154,77,.07)}.fh-ground{fill:#2b1a14}.fh-line{stroke:#ff9a4d}.fh-glow{opacity:.12}}
@@ -249,4 +249,4 @@ body.app{--brand:var(--a)}
 .app-buckle-dawn{--a:#b2402d;--a2:#8f2f20;--a1:#ff7a63}
 .app-common-purse{--a:#a5530a;--a2:#7a3d06;--a1:#f6c344}
 .app-paint-fan{--a:#86198f;--a2:#701a75;--a1:#e879f9}
-.app-feierabendheld{--a:#b9450f;--a2:#f0641e;--a1:#ff9a4d}
+.app-days-done{--a:#b9450f;--a2:#f0641e;--a1:#ff9a4d}

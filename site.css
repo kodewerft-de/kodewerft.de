@@ -246,7 +246,7 @@ body.app{--brand:var(--a)}
 .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,240px);gap:clamp(20px,5vw,56px);align-items:center;margin:clamp(36px,6vw,64px) 0;padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
 .feature:nth-of-type(even){grid-template-columns:minmax(170px,240px) minmax(0,1fr)}.feature:nth-of-type(even) .feature-shot{order:-1}
 .feature h2{margin-top:.1em}.feature p:last-child{margin-bottom:0}
-.feature-shot{margin:0}.feature-shot img{width:100%;height:auto;display:block;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.feature.feature-text,.feature.feature-text:nth-of-type(even){grid-template-columns:1fr}.feature-shot{margin:0}.feature-shot img{width:100%;height:auto;display:block;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .fh-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:clamp(36px,6vw,56px) 0}
 .fh-cards .card{display:block;text-decoration:none;color:inherit}.fh-cards .card:hover{border-color:var(--brand)}
 .fh-cards h3{margin:.2em 0 .4em;color:var(--brand)}.fh-cards p:last-child{color:var(--muted)}

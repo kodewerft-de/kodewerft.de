@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><id>https://kodewerft.de/en/new/</id><title>Kodewerft – New</title>
-<updated>2026-12-20T12:00:00Z</updated><author><name>Kodewerft</name></author>
+<updated>2026-12-21T12:00:00Z</updated><author><name>Kodewerft</name></author>
 <link rel="self" type="application/atom+xml" href="https://kodewerft.de/en/new/feed.xml"/><link rel="alternate" type="text/html" href="https://kodewerft.de/en/new/"/>
-<entry><id>https://kodewerft.de/slate-sprint/#submitted-2026-12-20</id><title>Slate Sprint submitted to Apple for review</title>
-<updated>2026-12-20T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/slate-sprint/"/>
-<summary>The whole times table on one slate: every fact you answer gets chalked in.</summary></entry>
-<entry><id>https://kodewerft.de/lantern-leap/#submitted-2026-12-20</id><title>Lantern Leap submitted to Apple for review</title>
-<updated>2026-12-20T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/lantern-leap/"/>
-<summary>A flame circles the rim of a paper lantern. One tap at the right moment and it leaps to the next.</summary></entry>
+<entry><id>https://kodewerft.de/mosaic-mile/#live-2026-12-21</id><title>Mosaic Mile is in the App Store</title>
+<updated>2026-12-21T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/mosaic-mile/"/>
+<summary>Every board you solve is laid as a glazed slab, and your pavement grows toward a mile.</summary></entry>
+<entry><id>https://kodewerft.de/ember-hour/#live-2026-12-21</id><title>Ember Hour is in the App Store</title>
+<updated>2026-12-21T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/ember-hour/"/>
+<summary>A focus timer, log by log: plan a sitting as a stack of logs and burn through them, one at a time.</summary></entry>
+<entry><id>https://kodewerft.de/seafoam-pause/#live-2026-12-21</id><title>Seafoam Pause is in the App Store</title>
+<updated>2026-12-21T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/seafoam-pause/"/>
+<summary>The swell sets the pace: in as it rises, out as it runs.</summary></entry>
 <entry><id>https://kodewerft.de/mosaic-mile/#submitted-2026-12-20</id><title>Mosaic Mile submitted to Apple for review</title>
 <updated>2026-12-20T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/mosaic-mile/"/>
 <summary>Every board you solve is laid as a glazed slab, and your pavement grows toward a mile.</summary></entry>
@@ -17,6 +20,12 @@
 <entry><id>https://kodewerft.de/seafoam-pause/#submitted-2026-12-20</id><title>Seafoam Pause submitted to Apple for review</title>
 <updated>2026-12-20T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/seafoam-pause/"/>
 <summary>The swell sets the pace: in as it rises, out as it runs.</summary></entry>
+<entry><id>https://kodewerft.de/slate-sprint/#submitted-2026-12-20</id><title>Slate Sprint submitted to Apple for review</title>
+<updated>2026-12-20T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/slate-sprint/"/>
+<summary>The whole times table on one slate: every fact you answer gets chalked in.</summary></entry>
+<entry><id>https://kodewerft.de/lantern-leap/#submitted-2026-12-20</id><title>Lantern Leap submitted to Apple for review</title>
+<updated>2026-12-20T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/lantern-leap/"/>
+<summary>A flame circles the rim of a paper lantern. One tap at the right moment and it leaps to the next.</summary></entry>
 <entry><id>https://kodewerft.de/days-done/#submitted-2026-12-19</id><title>Day&#x27;s Done submitted to Apple for review</title>
 <updated>2026-12-19T12:00:00Z</updated><link rel="alternate" type="text/html" href="https://kodewerft.de/en/days-done/"/>
 <summary>Quotes, jobs, hours and e-invoices for trade businesses: the invoice is out before you leave the site.</summary></entry>

@@ -49,6 +49,18 @@ p{margin:0 0 1em}
 .statusline{font:500 .82rem/1.5 var(--label);letter-spacing:.04em;color:var(--muted);margin:18px 0 0;font-variant-numeric:tabular-nums}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;background:var(--brand);color:var(--brand-ink)}
+.doors{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.door{display:grid;gap:4px;height:100%;padding:16px 18px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.door:hover{border-color:var(--brand)}.door strong{font:750 1.25rem/1.2 var(--display);color:var(--brand)}
+.door span{color:var(--muted);font-size:.95rem;line-height:1.4}.door .door-names{font:500 .74rem/1.5 var(--label);letter-spacing:.04em}
+.door-icons{display:flex;gap:6px;margin-bottom:6px}.door-icons img{width:40px;height:40px;border-radius:22.5%}
+.stages{list-style:none;counter-reset:st;margin:1.2em 0 0;padding:0;border-top:2px solid var(--ink)}
+.stages li{counter-increment:st;display:grid;grid-template-columns:2.4em minmax(0,1fr) minmax(8em,auto);gap:4px 16px;padding:14px 2px;border-bottom:1px solid var(--line);align-items:baseline}
+.stages li::before{content:counter(st,decimal-leading-zero);font:500 .8rem/1.6 var(--label);color:var(--muted)}
+.stages h3{margin:0 0 .2em}.stages p{margin:0}.stage-app{font-weight:650;text-align:right}
+@media (max-width:560px){.stages li{grid-template-columns:2.4em minmax(0,1fr)}.stage-app{grid-column:2;text-align:left}}
+.trade-apps{list-style:none;padding:0;margin:1em 0}.trade-apps li{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.trade-apps img{border-radius:22.5%}.trade-apps p{margin:4px 0 0}.trade-apps .state{color:var(--muted);font-weight:600}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
 
 /* sections */
@@ -131,6 +143,7 @@ details p{padding-bottom:16px;margin:0;color:var(--muted)}
 .apphero .wrap{display:grid;gap:clamp(16px,4vw,48px);grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:center;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(32px,5vw,64px)}
 .apphero .label{color:inherit;opacity:.8}
 .apphero h1{color:inherit;margin:.1em 0 .25em;font-size:clamp(2.4rem,6vw,4.2rem)}
+.apphero .sub{font:600 clamp(1rem,1.6vw,1.12rem)/1.4 var(--text);margin:0 0 .7em;opacity:.92;max-width:30em}
 .apphero .say{font:500 clamp(1.15rem,2.2vw,1.45rem)/1.4 var(--display);letter-spacing:-.01em;max-width:24em;margin:0}
 .heroid{display:flex;align-items:center;gap:14px;margin-bottom:18px}
 .apphero .icon{width:72px;height:72px;border-radius:22.5%}
@@ -146,6 +159,23 @@ details p{padding-bottom:16px;margin:0;color:var(--muted)}
 .app-body h2{font-size:1.6rem}
 .shots-app{display:flex;gap:16px;margin:24px 0 8px;justify-content:center}
 .shots-app img{width:min(46%,250px);height:auto;border-radius:26px;border:1px solid var(--line)}
+.shots-first{margin:clamp(16px,3vw,28px) auto 0;flex-wrap:wrap}
+@media (min-width:600px){.shots-first img{width:calc((100% - 48px)/4)}}
+.how{padding-left:1.3em}.how li{margin:.4em 0}.related{list-style:none;padding:0;margin:0 0 1.5em}.related li{padding:10px 0;border-bottom:1px solid var(--line)}
+/* first screen (site-3): wide = text and action left, motif right; phone = icon, name, subtitle, action box, first screenshot */
+@media (min-width:900px){.apphero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+@media (max-width:599px){
+.apphero .motif{display:none}
+.apphero .wrap{padding-top:18px;padding-bottom:18px}
+.heroid{margin-bottom:10px}.apphero .icon{width:56px;height:56px}.apphero .flag{width:28px;height:28px}
+.apphero .label{margin-bottom:6px}
+.apphero h1{font-size:clamp(2rem,9vw,2.4rem)}
+.apphero .sub{margin-bottom:.5em}
+.apphero .say{font-size:1.02rem;line-height:1.4}
+.action{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 16px;padding:12px 0}
+.action dt{font-size:.66rem}.action dd{font-size:.9rem;margin-bottom:4px}
+.action~.action-note{font-size:.85rem;line-height:1.4;margin-top:8px}
+.shots-first{margin-top:14px}.app-body{padding-top:20px}}
 .smallprint{border-top:2px solid var(--ink);margin-top:3em;padding-top:18px;font-size:.95rem;color:var(--muted)}
 .smallprint p{margin:0 0 .6em}
 body.app{--brand:var(--a)}

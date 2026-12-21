@@ -130,6 +130,8 @@ section{padding:clamp(44px,7vw,88px) 0}
 .prose h2{font-size:1.55rem;margin-top:1.8em;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:8 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
 .prose h3{margin-top:1.4em}
 .prose .card{margin:1.2em 0}
+.prose{overflow-wrap:break-word}.prose table{border-collapse:collapse;width:100%;font-size:.93rem}.prose th,.prose td{text-align:left;vertical-align:top;padding:10px 12px 10px 2px;border-bottom:1px solid var(--line)}
+.prose blockquote{margin:1.2em 0;padding:2px 0 2px 18px;border-left:3px solid var(--line);overflow-wrap:break-word}
 .note{border-left:3px solid var(--brand);padding:4px 0 4px 18px;margin:2em 0}
 .applist{columns:2 14em;padding-left:1.2em}
 details{border-bottom:1px solid var(--line);padding:0 2px}

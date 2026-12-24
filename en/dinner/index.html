@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Dead Before Dessert: the dinner of the day, play free</title><meta name="description" content="A darkly funny puzzle, free in your browser: eight guests, one poisoned glass. Seat them so that the rich one falls last. A new table every day."><link rel="canonical" href="https://kodewerft.de/en/dinner/"><link rel="alternate" hreflang="de" href="https://kodewerft.de/dinner/"><link rel="alternate" hreflang="en" href="https://kodewerft.de/en/dinner/"><link rel="alternate" hreflang="x-default" href="https://kodewerft.de/en/dinner/"><meta property="og:title" content="Dead Before Dessert: the dinner of the day, play free"><meta property="og:type" content="website"><meta property="og:site_name" content="Bad Ladle"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="de_DE"><meta property="og:description" content="A darkly funny puzzle, free in your browser: eight guests, one poisoned glass. Seat them so that the rich one falls last. A new table every day."><meta property="og:url" content="https://kodewerft.de/en/dinner/"><meta property="og:image" content="https://kodewerft.de/dinner/en/social.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A laid table from above: all eight guests are down, the pudding stands in the middle"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["WebApplication", "Game"], "name": "Dead Before Dessert", "description": "A darkly funny puzzle, free in your browser: eight guests, one poisoned glass. Seat them so that the rich one falls last. A new table every day.", "url": "https://kodewerft.de/en/dinner/", "applicationCategory": "GameApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript and WebGL 2", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "en", "image": "https://kodewerft.de/dinner/en/social.jpg", "publisher": {"@type": "Organization", "name": "Kodewerft", "url": "https://kodewerft.de/studio/", "logo": "https://kodewerft.de/studio/favicon.svg", "email": "kontakt@kodewerft.de", "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bad Ladle", "item": "https://kodewerft.de/en/"}, {"@type": "ListItem", "position": 2, "name": "Dead Before Dessert", "item": "https://kodewerft.de/en/dinner/"}]}]</script><link rel="stylesheet" href="../../dinner/dinner.css?v=4077d796"><link rel="preload" as="script" href="../../dinner/dinner.js?v=4077d796">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#0d1f1d">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="Kodewerft" href="../../en/new/feed.xml"></head>
+<body class="app-dinner">
+<a class="sprung" href="#inhalt">Skip to content</a>
+<header class="traeger"><a class="marke" href="../../en/" aria-label="Bad Ladle – home"><img src="../../favicon.svg" alt="" width="34" height="34"><span>Bad Ladle</span></a>
+<nav aria-label="Main navigation"><ul><li><a href="../../en/#apps">Apps</a></li><li><a href="../../en/studio/">Studio</a></li><li><a href="../../dinner/" lang="de" hreflang="de" aria-label="Deutsche Version">DE</a></li></ul></nav></header>
+<main id="inhalt">
+<section class="dinner leer" id="dinner" tabindex="-1" aria-label="Dead Before Dessert" data-adresse="https://kodewerft.de/en/dinner/" data-rechner="../../dinner/rechner.js?v=4077d796">
+<canvas id="g" aria-hidden="true"></canvas><canvas id="o" aria-hidden="true"></canvas>
+<div class="oben" id="oben"><div class="name"><h1>Dead Before Dessert</h1><p id="titel"></p><div class="werkzeug"><button type="button" id="ton" aria-label="Sound"></button><a href="#regeln" aria-label="Rules">?</a><button type="button" id="neu" aria-label="Seat everybody again" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="l" d="M5 12a7 7 0 1 0 2.3-5.2M5 4v4h4"/></svg></button></div></div><div class="bill weg" id="bill"></div></div>
+<div class="foot" id="foot"></div>
+<div class="stuehle" id="stuehle" role="group"></div>
+<div class="karte" id="card"></div><div class="say" id="say" role="status"></div><p class="nur-sr" id="ansage" role="status"></p>
+<div class="d-leer"><p>This game runs in your browser. For that it needs JavaScript and WebGL 2.</p></div>
+</section>
+<section class="regeln" id="regeln" aria-labelledby="r-h"><div>
+<h2 id="r-h">Eight guests, one glass, one heir</h2>
+<p>You lay the table, you pour, you inherit. Seat the guests on the free chairs and give one of them the glass. He falls and takes along whoever he points at. That one falls too, and so on.</p>
+<p>Everybody leaves his gold times his place in the chain: the first one once, the second twice, the eighth eight times. So it pays when the richest one sits until the end.</p>
+<p>After four small tables comes the dinner of the day: the same eight guests for everybody, and as many tries as you like. The next day we show the best table.</p>
+<div class="wahl"><button type="button" id="heute">Tonight’s dinner</button><button type="button" id="lernen">The four small tables</button></div>
+<p class="app">The app for iPhone and iPad is in the making.</p>
+<h3>Who comes to dinner</h3>
+<ul class="gaeste" id="gaeste">
+<li><div class="bild" data-g="butler"></div><div><b>Butler <em>2</em></b><span>Takes the next one along, clockwise.</span></div></li>
+<li><div class="bild" data-g="maid"></div><div><b>Maid <em>2</em></b><span>Takes the next one along, counter-clockwise.</span></div></li>
+<li><div class="bild" data-g="general"></div><div><b>General <em>3</em></b><span>Shoots straight across the table.</span></div></li>
+<li><div class="bild" data-g="cook"></div><div><b>Cook <em>1</em></b><span>Takes both neighbours along.</span></div></li>
+<li><div class="bild" data-g="dancer"></div><div><b>Dancer <em>2</em></b><span>Kicks the one after next.</span></div></li>
+<li><div class="bild" data-g="banker"></div><div><b>Banker <em>8</em></b><span>Very rich. Takes nobody along.</span></div></li>
+<li><div class="bild" data-g="twins"></div><div><b>Twins <em>2</em></b><span>Fall one by one: first clockwise, then back.</span></div></li>
+<li><div class="bild" data-g="vicar"></div><div><b>Vicar <em>2</em></b><span>Wakes the one who fell before him, then strikes like the maid.</span></div></li>
+<li><div class="bild" data-g="widow"></div><div><b>Widow <em>2</em></b><span>Gets richer with every dead neighbour. Takes the next one along, clockwise.</span></div></li>
+<li><div class="bild" data-g="huntress"></div><div><b>Huntress <em>3</em></b><span>Hits the richest one still sitting.</span></div></li>
+<li><div class="bild" data-g="notary"></div><div><b>Notary <em>1</em></b><span>Counts as four. Strikes across.</span></div></li>
+<li><div class="bild" data-g="medium"></div><div><b>Medium <em>3</em></b><span>Repeats what the last one did.</span></div></li>
+<li><div class="bild" data-g="gravedigger"></div><div><b>Gravedigger <em>1</em></b><span>+2 for everyone already down. Takes the next one along, clockwise.</span></div></li>
+<li><div class="bild" data-g="nanny"></div><div><b>Nanny <em>2</em></b><span>Hits the poorest one still sitting.</span></div></li>
+<li><div class="bild" data-g="fireworker"></div><div><b>Firework maker <em>1</em></b><span>Both neighbours and across.</span></div></li>
+<li><div class="bild" data-g="cousin"></div><div><b>Cousin <em>1</em></b><span>+4 for every cousin already down. Kicks the one after next.</span></div></li>
+<li><div class="bild" data-g="thief"></div><div><b>Thief <em>0</em></b><span>Leaves as much as the richest at the table. Takes the next one along, counter-clockwise.</span></div></li>
+<li><div class="bild" data-g="doctor"></div><div><b>Doctor <em>1</em></b><span>Wakes both neighbours. Strikes across.</span></div></li>
+</ul>
+<h3>What else lies on the table</h3>
+<p>The armchair (×2): whoever falls there leaves double. The draught (+1): whoever falls there counts as two. The long tablecloth: the first miss hits the next one still sitting. The family portrait: two alike side by side leave 3 more.</p>
+<p class="leise">With the keyboard: the arrow keys choose a chair or a guest, the return key seats him or passes the glass.</p>
+<p class="leise">No account, no ads. Your results stay in this browser. <a href="../../en/privacy.html">Privacy</a></p>
+</div></section>
+</main>
+<footer class="boden"><div class="innen"><ul><li><a href="../../en/press.html">Contact &amp; press</a></li><li><a href="../../en/privacy-facts.html">Privacy facts</a></li><li><a href="../../en/new/">New</a></li><li><a href="../../impressum.html">Legal notice (Impressum)</a></li><li><a href="../../en/privacy.html">Privacy</a></li><li><a href="../../dinner/" lang="de" hreflang="de">Deutsch</a></li></ul>
+<div class="marken"><p>© 2026 Kodewerft · Berlin</p><p><a href="../../en/studio/">A Kodewerft brand</a></p><p><a href="../../handwerk/en/">Kodewerft for trades</a></p></div></div></footer>
+<script src="../../dinner/dinner.js?v=4077d796"></script></body></html>

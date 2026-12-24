@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Tot vorm Dessert: das Dinner des Tages, kostenlos spielen</title><meta name="description" content="Denkspiel mit schwarzem Humor, kostenlos im Browser: Acht Gäste, ein vergiftetes Glas. Setz sie so, dass der Reiche zuletzt fällt. Jeden Tag ein neuer Tisch."><link rel="canonical" href="https://kodewerft.de/dinner/"><link rel="alternate" hreflang="de" href="https://kodewerft.de/dinner/"><link rel="alternate" hreflang="en" href="https://kodewerft.de/en/dinner/"><link rel="alternate" hreflang="x-default" href="https://kodewerft.de/en/dinner/"><meta property="og:title" content="Tot vorm Dessert: das Dinner des Tages, kostenlos spielen"><meta property="og:type" content="website"><meta property="og:site_name" content="Bad Ladle"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_US"><meta property="og:description" content="Denkspiel mit schwarzem Humor, kostenlos im Browser: Acht Gäste, ein vergiftetes Glas. Setz sie so, dass der Reiche zuletzt fällt. Jeden Tag ein neuer Tisch."><meta property="og:url" content="https://kodewerft.de/dinner/"><meta property="og:image" content="https://kodewerft.de/dinner/de/social.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Ein gedeckter Tisch von oben: alle acht Gäste liegen, in der Mitte steht der Pudding"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">[{"@context": "https://schema.org", "@type": ["WebApplication", "Game"], "name": "Tot vorm Dessert", "description": "Denkspiel mit schwarzem Humor, kostenlos im Browser: Acht Gäste, ein vergiftetes Glas. Setz sie so, dass der Reiche zuletzt fällt. Jeden Tag ein neuer Tisch.", "url": "https://kodewerft.de/dinner/", "applicationCategory": "GameApplication", "operatingSystem": "Web", "browserRequirements": "Requires JavaScript and WebGL 2", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "de", "image": "https://kodewerft.de/dinner/de/social.jpg", "publisher": {"@type": "Organization", "name": "Kodewerft", "url": "https://kodewerft.de/studio/", "logo": "https://kodewerft.de/studio/favicon.svg", "email": "kontakt@kodewerft.de", "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"}}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Bad Ladle", "item": "https://kodewerft.de/"}, {"@type": "ListItem", "position": 2, "name": "Tot vorm Dessert", "item": "https://kodewerft.de/dinner/"}]}]</script><link rel="stylesheet" href="../dinner/dinner.css?v=4077d796"><link rel="preload" as="script" href="../dinner/dinner.js?v=4077d796">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#0d1f1d">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="Kodewerft" href="../neu/feed.xml"></head>
+<body class="app-dinner">
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="traeger"><a class="marke" href="../" aria-label="Bad Ladle – Startseite"><img src="../favicon.svg" alt="" width="34" height="34"><span>Bad Ladle</span></a>
+<nav aria-label="Hauptnavigation"><ul><li><a href="../#apps">Apps</a></li><li><a href="../studio/">Studio</a></li><li><a href="../en/dinner/" lang="en" hreflang="en" aria-label="English version">EN</a></li></ul></nav></header>
+<main id="inhalt">
+<section class="dinner leer" id="dinner" tabindex="-1" aria-label="Tot vorm Dessert" data-adresse="https://kodewerft.de/dinner/" data-rechner="../dinner/rechner.js?v=4077d796">
+<canvas id="g" aria-hidden="true"></canvas><canvas id="o" aria-hidden="true"></canvas>
+<div class="oben" id="oben"><div class="name"><h1>Tot vorm Dessert</h1><p id="titel"></p><div class="werkzeug"><button type="button" id="ton" aria-label="Ton"></button><a href="#regeln" aria-label="Regeln">?</a><button type="button" id="neu" aria-label="Alle noch einmal setzen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="l" d="M5 12a7 7 0 1 0 2.3-5.2M5 4v4h4"/></svg></button></div></div><div class="bill weg" id="bill"></div></div>
+<div class="foot" id="foot"></div>
+<div class="stuehle" id="stuehle" role="group"></div>
+<div class="karte" id="card"></div><div class="say" id="say" role="status"></div><p class="nur-sr" id="ansage" role="status"></p>
+<div class="d-leer"><p>Dieses Spiel läuft in deinem Browser. Dafür braucht es JavaScript und WebGL 2.</p></div>
+</section>
+<section class="regeln" id="regeln" aria-labelledby="r-h"><div>
+<h2 id="r-h">Acht Gäste, ein Glas, ein Erbe</h2>
+<p>Du deckst den Tisch, du gießt ein, du erbst. Setz die Gäste auf die freien Stühle und gib einem von ihnen das Glas. Er fällt und reißt mit, auf wen er zeigt. Der fällt auch, und so weiter.</p>
+<p>Jeder vererbt sein Gold mal seinen Platz in der Kette: der Erste einfach, der Zweite doppelt, der Achte achtfach. Darum lohnt es sich, wenn der Reichste bis zuletzt sitzen bleibt.</p>
+<p>Nach vier kleinen Tischen kommt das Dinner des Tages: für alle dieselben acht Gäste und so viele Versuche, wie du willst. Am nächsten Tag zeigen wir die beste Tafel.</p>
+<div class="wahl"><button type="button" id="heute">Dinner von heute</button><button type="button" id="lernen">Die vier kleinen Tische</button></div>
+<p class="app">Die App für iPhone und iPad ist in Arbeit.</p>
+<h3>Wer zu Tisch kommt</h3>
+<ul class="gaeste" id="gaeste">
+<li><div class="bild" data-g="butler"></div><div><b>Butler <em>2</em></b><span>Reißt den Nächsten mit, im Uhrzeigersinn.</span></div></li>
+<li><div class="bild" data-g="maid"></div><div><b>Zofe <em>2</em></b><span>Reißt den Nächsten mit, gegen den Uhrzeigersinn.</span></div></li>
+<li><div class="bild" data-g="general"></div><div><b>General <em>3</em></b><span>Schießt quer über den Tisch.</span></div></li>
+<li><div class="bild" data-g="cook"></div><div><b>Koch <em>1</em></b><span>Reißt beide Nachbarn mit.</span></div></li>
+<li><div class="bild" data-g="dancer"></div><div><b>Tänzerin <em>2</em></b><span>Tritt den Übernächsten.</span></div></li>
+<li><div class="bild" data-g="banker"></div><div><b>Bankier <em>8</em></b><span>Sehr reich. Reißt niemanden mit.</span></div></li>
+<li><div class="bild" data-g="twins"></div><div><b>Zwillinge <em>2</em></b><span>Fallen einzeln: erst im, dann gegen den Uhrzeigersinn.</span></div></li>
+<li><div class="bild" data-g="vicar"></div><div><b>Pfarrer <em>2</em></b><span>Weckt den, der vor ihm fiel, und schlägt zu wie die Zofe.</span></div></li>
+<li><div class="bild" data-g="widow"></div><div><b>Witwe <em>2</em></b><span>Wird mit jedem toten Nachbarn reicher. Reißt den Nächsten mit, im Uhrzeigersinn.</span></div></li>
+<li><div class="bild" data-g="huntress"></div><div><b>Jägerin <em>3</em></b><span>Trifft den Reichsten, der noch sitzt.</span></div></li>
+<li><div class="bild" data-g="notary"></div><div><b>Notar <em>1</em></b><span>Zählt für vier. Trifft quer.</span></div></li>
+<li><div class="bild" data-g="medium"></div><div><b>Medium <em>3</em></b><span>Macht nach, was der Letzte tat.</span></div></li>
+<li><div class="bild" data-g="gravedigger"></div><div><b>Totengräber <em>1</em></b><span>+2 für jeden, der schon liegt. Reißt den Nächsten mit, im Uhrzeigersinn.</span></div></li>
+<li><div class="bild" data-g="nanny"></div><div><b>Amme <em>2</em></b><span>Trifft den Ärmsten, der noch sitzt.</span></div></li>
+<li><div class="bild" data-g="fireworker"></div><div><b>Feuerwerker <em>1</em></b><span>Beide Nachbarn und quer.</span></div></li>
+<li><div class="bild" data-g="cousin"></div><div><b>Cousin <em>1</em></b><span>+4 für jeden Cousin, der schon liegt. Tritt den Übernächsten.</span></div></li>
+<li><div class="bild" data-g="thief"></div><div><b>Diebin <em>0</em></b><span>Vererbt so viel wie der Reichste am Tisch. Reißt den Nächsten mit, gegen den Uhrzeigersinn.</span></div></li>
+<li><div class="bild" data-g="doctor"></div><div><b>Doktor <em>1</em></b><span>Weckt beide Nachbarn. Trifft quer.</span></div></li>
+</ul>
+<h3>Was sonst auf dem Tisch liegt</h3>
+<p>Der Sessel (×2): Wer dort fällt, vererbt doppelt. Der Durchzug (+1): Wer dort fällt, zählt für zwei. Das lange Tischtuch: Der erste Fehlgriff trifft den Nächsten, der noch sitzt. Das Familienbild: Gleiche nebeneinander vererben 3 mehr.</p>
+<p class="leise">Mit der Tastatur: Pfeiltasten wählen einen Stuhl oder einen Gast, die Eingabetaste setzt ihn oder reicht das Glas.</p>
+<p class="leise">Kein Konto, keine Werbung. Deine Ergebnisse bleiben in diesem Browser. <a href="../datenschutz.html">Datenschutz</a></p>
+</div></section>
+</main>
+<footer class="boden"><div class="innen"><ul><li><a href="../presse.html">Kontakt &amp; Presse</a></li><li><a href="../versprechen.html">Datenschutz-Fakten</a></li><li><a href="../neu/">Neu</a></li><li><a href="../impressum.html">Impressum</a></li><li><a href="../datenschutz.html">Datenschutz</a></li><li><a href="../en/dinner/" lang="en" hreflang="en">English</a></li></ul>
+<div class="marken"><p>© 2026 Kodewerft · Berlin</p><p><a href="../studio/">Eine Marke von Kodewerft</a></p><p><a href="../handwerk/">Kodewerft fürs Handwerk</a></p></div></div></footer>
+<script src="../dinner/dinner.js?v=4077d796"></script></body></html>

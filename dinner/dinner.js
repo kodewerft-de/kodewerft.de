@@ -471,8 +471,8 @@ const ALSO = DE ?
   { widow: 'Takes the next one along, clockwise.', gravedigger: 'Takes the next one along, clockwise.', thief: 'Takes the next one along, counter-clockwise.', cousin: 'Kicks the one after next.' };
 const full = id => TXT[id] + (ALSO[id] ? ' ' + ALSO[id] : '');
 const EXTRA = DE ?
-  { arm: ['×2', 'Sessel', 'Wer dort fällt, vererbt doppelt.'], draught: ['+1', 'Durchzug', 'Wer dort fällt, zählt für zwei.'], cloth: ['', 'Langes Tischtuch', 'Der erste Fehlgriff trifft den Nächsten.'], portrait: ['', 'Familienbild', 'Gleiche nebeneinander vererben 3 mehr.'] } :
-  { arm: ['×2', 'Armchair', 'Whoever falls there leaves double.'], draught: ['+1', 'Draught', 'Whoever falls there counts as two.'], cloth: ['', 'Long tablecloth', 'The first miss hits the next one.'], portrait: ['', 'Family portrait', 'Two alike side by side leave 3 more.'] };
+  { arm: ['×2', 'Sessel', 'Wer dort fällt, vererbt doppelt.'], draught: ['+1', 'Durchzug', 'Wer dort fällt, zählt für zwei.'], cloth: ['', 'Langes Tischtuch', 'Geht ein Schlag ins Leere, trifft er den Nächsten. Einmal je Glas.'], portrait: ['', 'Familienbild', 'Gleiche nebeneinander vererben 3 mehr.'] } :
+  { arm: ['×2', 'Armchair', 'Whoever falls there leaves double.'], draught: ['+1', 'Draught', 'Whoever falls there counts as two.'], cloth: ['', 'Long tablecloth', 'The first blow that hits nobody goes on to the next guest. Once per glass.'], portrait: ['', 'Family portrait', 'Two alike side by side leave 3 more.'] };
 const ZAHL = DE ? ['Niemand', 'Einer', 'Zwei', 'Drei', 'Vier', 'Fünf', 'Sechs', 'Sieben', 'Acht'] : ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight'];
 const dead = k => k === 8 ? T('Alle acht tot', 'All eight dead') : T(`${ZAHL[k]} von acht tot`, `${ZAHL[k]} of eight dead`);
 const dayName = n => dayDate(n).toLocaleDateString(DE ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
